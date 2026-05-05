@@ -1,0 +1,28 @@
+<% layout('layouts/main.layout') %>
+<% block('title', 'Notifications') %>
+<div class="notifications-content">
+  <div class="notifications-header">
+    <h2>Notifications</h2>
+    <button class="btn-secondary">Mark All as Read</button>
+  </div>
+  <div class="notifications-list">
+    <div class="notification-item unread">
+      <div class="notification-icon">🔔</div>
+      <div class="notification-content">
+        <h4>System Maintenance</h4>
+        <p>Scheduled maintenance will occur tonight from 2-4 AM.</p>
+        <span class="notification-time">2 hours ago</span>
+      </div>
+      <button class="mark-read-btn">Mark as Read</button>
+    </div>
+    <div class="notification-item">
+      <div class="notification-icon">⚠️</div>
+      <div class="notification-content">
+        <h4>High CPU Usage</h4>
+        <p>Your server is experiencing high CPU usage. Please check your applications.</p>
+        <span class="notification-time">1 day ago</span>
+      </div>
+      <button class="mark-read-btn">Mark as Read</button>
+    </div>
+  </div>
+</div>

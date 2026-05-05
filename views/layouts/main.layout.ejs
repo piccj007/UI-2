@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title || 'Dashboard' %></title>
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/dashboard.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h2>Cloud Dashboard</h2>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="/dashboard" class="nav-link" data-page="dashboard">
+        <span class="icon">🏠</span> Dashboard
+      </a>
+      <a href="/dashboard/resources" class="nav-link" data-page="resources">
+        <span class="icon">☁️</span> My Resources <span class="badge">Coming Soon</span>
+      </a>
+      <a href="/dashboard/analytics" class="nav-link" data-page="analytics">
+        <span class="icon">📊</span> Analytics <span class="badge">Coming Soon</span>
+      </a>
+      <a href="/dashboard/notifications" class="nav-link" data-page="notifications">
+        <span class="icon">🔔</span> Notifications
+      </a>
+      <a href="/dashboard/settings" class="nav-link" data-page="settings">
+        <span class="icon">⚙️</span> Settings
+      </a>
+      <a href="/logout" class="nav-link">
+        <span class="icon">🚪</span> Logout
+      </a>
+    </nav>
+  </div>
+  <div class="main-content">
+    <header class="top-header">
+      <div class="page-title">
+        <h1><%= title || 'Dashboard' %></h1>
+      </div>
+      <div class="header-actions">
+        <button class="notification-btn">
+          <span class="icon">🔔</span>
+          <span class="notification-count">3</span>
+        </button>
+        <div class="user-menu">
+          <img src="/images/avatar.png" alt="Avatar" class="avatar">
+          <span><%= user.name %></span>
+          <div class="dropdown">
+            <a href="/dashboard/profile">My Profile</a>
+            <a href="/dashboard/settings">Settings</a>
+            <a href="/logout">Logout</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="content-area">
+      <%- body %>
+    </main>
+    <footer class="footer">
+      <p>&copy; 2023 Cloud Dashboard. All rights reserved.</p>
+    </footer>
+  </div>
+  <script src="/js/main.js"></script>
+  <script src="/js/charts.js"></script>
+</body>
+</html>
